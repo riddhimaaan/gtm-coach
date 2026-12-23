@@ -1,0 +1,10 @@
+# Raw research downloads (large, third-party content, people's comments)
+sources/
+work/web/
+work/li/*.txt
+
+# Team-only review notes
+notes/
+
+# Test runs
+work/plugin-test/
