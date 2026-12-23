@@ -6,6 +6,23 @@ Most advice on cold email and LinkedIn outreach is one-size-fits-all: "buy 25 ma
 
 This plugin makes Claude find those things out first, and then answer for you.
 
+## Install
+
+In Claude Code, run these two commands:
+
+```
+/plugin marketplace add riddhimaaan/gtm-coach
+/plugin install gtm-coach@gtm-coach
+```
+
+Or in one step:
+
+```
+/plugin install gtm-coach --marketplace riddhimaaan/gtm-coach
+```
+
+Then say "set me up".
+
 ## What it does
 
 - **Learns your business once.** A short setup asks about your business, offer, audience, goals, budget and current outreach, and saves it. If you don't know your market yet, it helps you work it out.

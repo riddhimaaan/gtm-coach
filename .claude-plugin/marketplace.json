@@ -1,0 +1,16 @@
+{
+  "name": "gtm-coach",
+  "owner": {
+    "name": "riddhimaaan"
+  },
+  "metadata": {
+    "description": "Outbound advice that fits your business: cold email and LinkedIn outreach."
+  },
+  "plugins": [
+    {
+      "name": "gtm-coach",
+      "source": "./plugin/gtm-coach",
+      "description": "Outbound advice that fits your business. Claude learns your offer, market, budget and setup once, then answers cold email and LinkedIn outreach questions by first working out what the answer depends on for you."
+    }
+  ]
+}

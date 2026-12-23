@@ -18,13 +18,28 @@ The file that teaches Claude how to answer is
 `plugin/gtm-coach/skills/gtm-advisor/references/worked-examples.md`.
 It holds five questions, one of each type, with the thinking and the final answer for each.
 
-## Try it
+## Install it
+
+In Claude Code, run these two commands:
+
+```
+/plugin marketplace add riddhimaaan/gtm-coach
+/plugin install gtm-coach@gtm-coach
+```
+
+Then say "set me up".
+
+To pick up a newer version later:
+
+```
+/plugin marketplace update gtm-coach
+```
+
+To try a local copy without installing it:
 
 ```
 claude --plugin-dir plugin/gtm-coach
 ```
-
-Then say "set me up".
 
 ## Change it
 
