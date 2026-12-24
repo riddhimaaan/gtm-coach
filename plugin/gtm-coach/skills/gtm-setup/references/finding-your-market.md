@@ -1,12 +1,12 @@
 # Helping a beginner find their market
 
-Use this when the user cannot say who they sell to, or says "anyone who needs it".
+Use this only when the user asks for help choosing who to sell to, or says "anyone who needs it" and wants help narrowing it. It is never part of the setup.
 
 ## The idea
 
 A target market is a guess about **who has the problem right now and can pay to fix it**. Nobody finds the perfect one by thinking. The aim is 2 or 3 sensible groups to test, so that replies choose the winner.
 
-Do this with the user, one question at a time. Do not hand them the questions as homework.
+Start with what you already know from their profile and the conversation, and make your own first guess at 2 or 3 groups. Use the questions below only to fill what you cannot work out yourself. Ask at most 3 at a time, open, with no options to pick from. Do not hand them the questions as homework.
 
 ## If they have no clear offer yet
 
@@ -81,7 +81,7 @@ If the fit looks poor, say so honestly and note it in the profile. Do not hide i
 
 ## What to save
 
-In the profile's Audience section, record the first group to test, its rough size, the other groups, and mark "How sure they are" as **first guess to test**. That mark tells later answers to treat the audience as a guess and to suggest small tests before big spending.
+In the profile's Audience section, record the first group to test and mark "How sure this is" as **first guess to test**. Put its rough size and the other groups worth testing in Notes, one line each. That mark tells later answers to treat the audience as a guess and to suggest small tests before big spending.
 
 ## Never do this
 

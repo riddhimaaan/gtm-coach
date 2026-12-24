@@ -1,6 +1,6 @@
 {
   "name": "gtm-coach",
-  "version": "0.1.0",
-  "description": "Outbound advice that fits your business. Claude learns your offer, market, budget and setup once, then answers cold email and LinkedIn outreach questions by first working out what the answer depends on for you.",
+  "version": "0.2.0",
+  "description": "Outbound advice that fits your business. Claude learns your business, offer and audience once, then answers cold email and LinkedIn outreach questions by first working out what the answer depends on for you.",
   "keywords": ["cold email", "linkedin outreach", "outbound", "gtm", "lead generation"]
 }

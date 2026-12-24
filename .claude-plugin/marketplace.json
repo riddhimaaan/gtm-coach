@@ -10,7 +10,7 @@
     {
       "name": "gtm-coach",
       "source": "./plugin/gtm-coach",
-      "description": "Outbound advice that fits your business. Claude learns your offer, market, budget and setup once, then answers cold email and LinkedIn outreach questions by first working out what the answer depends on for you."
+      "description": "Outbound advice that fits your business. Claude learns your business, offer and audience once, then answers cold email and LinkedIn outreach questions by first working out what the answer depends on for you."
     }
   ]
 }

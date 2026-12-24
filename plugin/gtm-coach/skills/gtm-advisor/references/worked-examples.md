@@ -8,6 +8,12 @@ This file shows five real questions, one of each type, from the first thought to
 
 In each example, **"The thinking"** is internal. The user never sees it. They only see the messages.
 
+**How the questions look in every example:** at most 3, each asking for one thing, open, about this problem, with nothing asked that is already known. No options, no ranges, no example answers to pick from. When a fact can be checked or worked out instead of asked, it is.
+
+**How the messages sound in every example:** simple, everyday words, even in the technical ones. Any technical name the user must see (warm-up, DKIM, TXT record) gets a few plain words saying what it is, the first time. See `plain-words.md`.
+
+**About the profiles:** each holds the business, offer and audience from setup. Some also hold sections added in earlier conversations, such as a cold email setup. A missing section means not known yet.
+
 | # | Type | Question | Section |
 |---|---|---|---|
 | 1 | ASK | "How many mailboxes and domains should I buy?" | Cold email |
@@ -25,30 +31,28 @@ In each example, **"The thinking"** is internal. The user never sees it. They on
 ### What the profile says
 
 - **Business:** Priya runs a two-person studio that builds websites for dental clinics. $4,000 per site. United States.
-- **Audience:** owners of dental clinics. Market size: not known.
-- **Goal:** not set. **Budget:** not set.
-- **Cold email so far:** none. No domains or mailboxes.
-- **Who answers leads:** Priya herself.
+- **Audience:** owners of dental clinics in the US (estimate, from her website).
+- **Nothing else yet.** There is no cold email section and no goals section, so her setup, goal and budget are not known.
 
 ### The thinking
 
 1. **The real question.** She wants to start getting sales calls without buying too much or too little. The count of mailboxes is only the tool for that.
 2. **The type.** ASK. The words are "how many", and the answer would be different for a different business. There is no fixed number to look up.
-3. **What it depends on.** `cold-email/02-infrastructure.md` lists four things: calls wanted and how many she can handle, market size, emails needed to book one call, and monthly budget.
-4. **Check the profile against each one.**
+3. **What it depends on.** `cold-email/02-infrastructure.md` lists the usual things under "Ask first": calls wanted and how many she can handle, market size, emails needed to book one call, and monthly budget. That list is a menu. Keep only what would change her answer.
+4. **Check the profile and the question against each one.**
    - Calls wanted: missing. Must ask.
-   - Calls she can handle: missing. She answers leads herself, so this is a real limit. Must ask.
-   - Market size: marked "not known". Must ask, and be ready for "no idea".
-   - Emails per call: she has never sent. There is nothing to ask. Use the starting assumption from the knowledge file (300 to 500) and say so.
+   - Market size: missing. Must ask, and be ready for "no idea".
    - Budget: missing. Must ask.
-5. **So: three questions, not four.** Asking "how many emails does it take you to book a call?" would show the profile had not been read.
+   - Emails per call: she says "to start", so she has never sent. There is nothing to ask. Use the starting assumption from the knowledge file (300 to 500) and say so.
+   - Calls she can handle: it matters, but people usually answer "calls wanted" with their time in mind. Check it in the answer instead of adding a fourth question.
+5. **So: three questions, each asking one thing.** No ranges to pick from for market size. "A guess is fine" does that job without putting words in her mouth. Asking "how many emails does it take you to book a call?" would show the question had not been read.
 
 ### What was sent first
 
 > Happy to work this out with you. The number depends on three things I don't have yet:
 >
-> 1. **How many sales calls a month do you want**, and how many could you really take? You answer leads yourself, so this matters.
-> 2. **Roughly how many dental clinics could you sell to?** Under 2,000, between 2,000 and 50,000, or more? A guess is fine.
+> 1. **How many sales calls a month do you want?**
+> 2. **Roughly how many dental clinics could you sell to?** A guess is fine.
 > 3. **What can you spend a month** on tools and mailboxes?
 >
 > You haven't sent cold email before, so I'll use a starting assumption for how many emails it takes to book a call. We'll replace it with your real number later.
@@ -58,6 +62,8 @@ In each example, **"The thinking"** is internal. The user never sees it. They on
 > "6 calls a month would be great. I can't take more than 2 a week. No idea how many clinics. Maybe $150 a month."
 
 ### The thinking, continued
+
+She added her own limit (2 a week) without being asked. Use it.
 
 "No idea" on market size is not a reason to skip the check. It is a small job to do together. Market size decides whether she can send for months or would run out in weeks.
 
@@ -107,11 +113,14 @@ And one honesty check: the whole answer rests on the assumed 400. Work out how f
 > - New mailboxes should send 20 or fewer emails a day at first. You'll start near 100 a day and reach 115 after a few weeks.
 > - The 400 is a guess. After your first 1,000 to 2,000 emails we'll use your real number. If it takes you 200 emails to book a call, 3 mailboxes would be enough. If it takes 600, you'd need 7.
 >
-> **Next step:** buy the 2 domains and start warm-up the same day. Domains need about 30 days before real sending, so use that month to build your list. Shall I check today's prices for mailboxes and a sending tool?
+> **Next step:** buy the 2 domains and turn on warm-up the same day. Warm-up means your new mailboxes send a few emails a day and slowly build up, so Gmail and Outlook learn to trust them. Domains need about 30 days before real sending, so use that month to build your list. Shall I check today's prices for mailboxes and a sending tool?
+>
+> I can also save your goal, budget and clinic count to your profile, so you won't be asked again.
 
 ### Why this was the right path
 
-- Nothing was asked that the profile already held or already answered.
+- Three open questions, one thing each. No options, no ranges.
+- Nothing was asked that the profile or the question already answered. Her time limit was checked in the answer, not asked as a fourth question.
 - "No idea" was treated as a job to do together, not as a dead end.
 - The answer came from her goal, her market, her time and her budget. Every line of the maths uses one of her facts.
 - The one assumption was named, and she was told how the answer moves if it is wrong.
@@ -131,6 +140,8 @@ Same question. What changed the answer was market size.
 - "Start with 25 to 50 mailboxes." That is one course's default for large markets and proven offers.
 - "3 domains with 5 mailboxes each," with no questions asked.
 - Eight questions in a row, half of them already in the profile.
+- Giving choices such as "under 2,000, 2,000 to 50,000, or more?". She picks a box instead of thinking about her own market, and the boxes are ours, not hers.
+- Asking about her offer, her proof or her goals beyond calls. None of them changes how many mailboxes she needs.
 - Fitting a tight budget by pushing more emails through each mailbox. Lower the goal instead.
 
 ---
@@ -142,8 +153,8 @@ Same question. What changed the answer was market size.
 ### What the profile says
 
 - **Business:** Dan runs IT support for small law firms in the UK. £1,500 a month per client.
-- **Setup:** 2 domains, 4 Google Workspace mailboxes, Smartlead.
-- **Results:** nothing recorded.
+- **Cold email (added in an earlier conversation):** 2 domains, 4 Google Workspace mailboxes, Smartlead.
+- **No results section.** Nothing measured has been saved.
 
 ### The thinking
 
@@ -151,8 +162,15 @@ Same question. What changed the answer was market size.
 2. **The type.** DIAGNOSE. A result is missing. His own diagnosis ("the copy is bad") is a guess, so it is not the starting point.
 3. **Where can it break?** `cold-email/01-foundations.md` gives the order: first the technical side (do emails reach the inbox?), then the list (the right people?), then the offer and copy. Also possible: too few emails to judge, or replies that exist but are hidden. Check from the bottom up.
 4. **Use the number he gave.** Zero replies from 3,000 emails. `cold-email/07-testing-and-scaling.md` says that at a normal reply rate, zero replies after 300 emails already means something is wrong. At 3,000, even if only 1 person in 500 ever replied, the chance of seeing zero would be about 1 in 400. And bad copy still earns a few "no thanks" and "remove me" replies. Total silence means the emails are not being seen, or the replies are not showing up. So copy goes to the bottom of the list **before reading his email**.
-5. **Check the profile.** It has the mailboxes, domains and tool. Missing: how many days the sending took, how old the domains are, whether there was warm-up, the bounce rate, and whether the real email has ever been tested.
-6. **Ask for the facts that locate the break.** Four, plus one quick check for hidden replies.
+5. **Check the profile.** It has the mailboxes, domains and tool. Missing: how many days the sending took, how soon after buying the domains he started, whether there was warm-up, the bounce rate, and whether the real email has ever been tested.
+6. **Cut the list down to what locates the break.**
+   - Days of sending: gives emails per mailbox per day. Ask.
+   - Days between buying the domains and the first send: gives domain age. Ask.
+   - Bounce rate: shows whether the list is damaging the domains. Ask.
+   - Warm-up: do not ask. If sending started within days of buying, warm-up cannot have been enough, whatever he says. A question whose answer changes nothing is a wasted question.
+   - Inbox test and hidden replies: these are not questions. They are two checks he can run himself in two minutes, and they settle more than any answer would.
+   - His offer, his market, his goals: do not ask. They do not locate a break in sending.
+7. **So: three questions, one thing each, plus two checks.**
 
 ### What was sent first
 
@@ -160,18 +178,19 @@ Same question. What changed the answer was market size.
 >
 > Zero replies from 3,000 emails is too quiet. Even a weak email to the wrong people gets a few "no thanks" and "take me off your list" replies. Silence this complete usually means people are not seeing the emails at all.
 >
-> Four quick things so I can find where it breaks:
+> Three quick questions so I can find where it breaks:
 >
 > 1. Over how many days did the 3,000 go out?
-> 2. When did you buy the two domains, and did the mailboxes warm up before the campaign started?
-> 3. What bounce rate does Smartlead show?
-> 4. Send your real email (not a test line) to a Gmail address and an Outlook address that you own. Where does it land?
+> 2. How many days after buying the two domains did you start sending?
+> 3. What share of your emails came back undelivered? Smartlead shows this as "bounce rate".
 >
-> Also open one of the real mailboxes in Gmail and look for replies there, in case they are not showing in Smartlead.
+> And two checks you can do in two minutes:
+> - Send your real email (not a test line) to a Gmail address and an Outlook address that you own. Where does it land?
+> - Open one of the real mailboxes in Gmail and look for replies there, in case they are not showing in Smartlead.
 
 ### What the user said
 
-> "10 days. Bought the domains about 2 weeks ago and started sending 2 days later. No warm-up. Bounces are 6%. It went to spam in Gmail and junk in Outlook. Nothing in the real inboxes."
+> "10 days. Started 2 days after buying them. Bounces are 6%. It went to spam in Gmail and junk in Outlook. Nothing in the real inboxes."
 
 ### The thinking, continued
 
@@ -179,7 +198,7 @@ Same question. What changed the answer was market size.
 |---|---|---|
 | Volume per mailbox | 3,000 ÷ 10 days ÷ 4 mailboxes = 75 a day | 20 to 25 a day, and 20 or fewer when new. He is at 3 times that |
 | Domain age at first send | 2 days | At least 30 days |
-| Warm-up | None | From day one |
+| Warm-up | 2 days at most, so effectively none | From day one, for weeks |
 | Bounce rate | 6% | Pause above about 3% |
 | Real email in his own inboxes | Spam on both | This confirms the break |
 | Hidden replies | None in the real mailboxes | Ruled out |
@@ -203,14 +222,14 @@ One thing for later: he was sending 300 a day. Does he need that many? That depe
 > | | You | Rule of thumb |
 > |---|---|---|
 > | Emails per mailbox per day | 75 (3,000 ÷ 10 days ÷ 4 mailboxes) | 20 to 25, fewer when new |
-> | Domain age at first send | 2 days | At least 30 days |
-> | Warm-up | None | From day one |
-> | Bounce rate | 6% | Pause above about 3% |
+> | Wait after buying the domains | 2 days | At least 30 days |
+> | Warm-up (a slow start that builds trust) | 2 days at most | From day one, for weeks |
+> | Emails that came back undelivered | 6% | Stop and fix above about 3% |
 >
 > **Do these today:**
 > 1. Pause the campaign on all 4 mailboxes, not only the worst one.
-> 2. Turn warm-up on for all 4. Send nothing cold.
-> 3. Verify your list before you use it again. 6% bounces means bad addresses, and those hurt the domains too.
+> 2. Turn on warm-up for all 4. It sends a few normal-looking emails a day so inboxes start trusting you again. Send no cold emails for now.
+> 3. Run your list through an email checker before you use it again. It removes dead addresses. 6% coming back means many are dead, and that hurts your domains too.
 >
 > **What happens next:**
 > - Wait 2 to 4 weeks. Then send your real email to your own Gmail and Outlook again.
@@ -225,7 +244,9 @@ One thing for later: he was sending 300 a day. Does he need that many? That depe
 
 - The user's own diagnosis was treated as a guess.
 - His number (3,000 with zero replies) was used to rule copy out before reading a word of it.
-- The questions were the few that locate the break. One of them was a test he could run in two minutes.
+- Three questions, one thing each, all about the break. Nothing about his business.
+- Warm-up was not asked, because the domain dates already answered it.
+- Two of the most useful facts came from checks he ran himself, not from questions.
 - The checking stopped at the first break found.
 - The timeline was honest. No trick was offered.
 - He was told what not to touch, which saves him a week of wasted work.
@@ -242,6 +263,7 @@ Same question. What changed the answer was how many emails had gone out.
 
 - Rewriting the email because that is what he asked for.
 - A list of ten things that "could" be wrong, with no attempt to find which one.
+- Ten questions to cover every cause at once, or questions about his offer and market before the sending has been checked.
 - "Add more mailboxes." More volume is never the answer to no results.
 - Promising a quick recovery.
 
@@ -254,8 +276,8 @@ Same question. What changed the answer was how many emails had gone out.
 ### What the profile says
 
 - **Business:** Aisha runs a recruitment agency for logistics companies.
-- **Setup:** 2 sending domains, 6 Google Workspace mailboxes bought directly from Google, Smartlead.
-- **Where DNS is managed:** not recorded.
+- **Cold email (added earlier):** 2 sending domains, 6 Google Workspace mailboxes bought directly from Google, Smartlead.
+- **Where DNS is managed:** not in the profile.
 
 ### The thinking
 
@@ -273,7 +295,7 @@ Same question. What changed the answer was how many emails had gone out.
 
 ### What was sent first
 
-> Quick question so I give you the right steps: where is the DNS for your two sending domains managed? It is usually where you bought them, unless you moved the nameservers to something like Cloudflare.
+> Quick question so I give you the right steps: where do you manage the settings for your two sending domains? Usually that's where you bought them, like GoDaddy or Namecheap, unless you moved them to something like Cloudflare.
 
 ### What the user said
 
@@ -281,7 +303,9 @@ Same question. What changed the answer was how many emails had gone out.
 
 ### The answer that was sent
 
-> You do this **once per domain**, so twice. Not once per mailbox. You need to be signed in to Google as a super admin.
+> DKIM is like a signature on every email you send. It proves the email really came from you, so Gmail and Outlook trust it more.
+>
+> You do this **once per domain**, so twice. Not once per mailbox. You need to be signed in to Google with the main admin account.
 >
 > **In Google Admin**
 > 1. Go to Menu → Apps → Google Workspace → Gmail, then click **Authenticate email**.
@@ -290,8 +314,8 @@ Same question. What changed the answer was how many emails had gone out.
 > 4. Copy the two values it shows you: the host name and the TXT record value.
 >
 > **In Cloudflare** (not Namecheap, because your nameservers point to Cloudflare)
-> 5. Add one DNS record for that domain:
->    - Type: TXT
+> 5. Open the settings page for that domain (Cloudflare calls it DNS) and add one new record:
+>    - Type: TXT (a line of text)
 >    - Name: `google._domainkey`
 >    - Value: the long text you copied. It starts with `v=DKIM1; k=rsa; p=`
 >
@@ -301,23 +325,24 @@ Same question. What changed the answer was how many emails had gone out.
 >
 > Then repeat all of it for the second domain. Each domain gets its own key.
 >
-> **To check it worked:** send an email from one of the mailboxes to someone else's Gmail address. Google says a test sent to yourself does not count. Open the full header of the email and look for `DKIM=pass` next to Authentication-Results.
+> **To check it worked:** send an email from one of the mailboxes to someone else's Gmail address. Google says a test sent to yourself does not count. Ask them to open the email, click the three dots, choose **Show original**, and look for the word PASS next to DKIM.
 >
 > **Where people get stuck:**
 > - The record was added at Namecheap. For you it must be in Cloudflare.
 > - The name got doubled. If the Name box adds your domain for you, type only `google._domainkey`.
 > - The long value was cut off when pasted. Check the end of it.
-> - If Cloudflare will not accept the long value, go back and generate a 1024 key instead. Google's page allows that.
-> - If Google will not show a key at all on a brand new account, Google says to wait 24 to 72 hours after Gmail is switched on.
+> - If Cloudflare will not accept the long value, go back and choose the shorter key length (1024) instead. Google's page allows that.
+> - If Google will not show a key at all on a brand new account, Google says to wait 1 to 3 days after Gmail is switched on.
 >
-> **After this:** once DKIM passes and SPF is in place, wait 48 hours and add DMARC with `p=none`.
+> **After this:** once DKIM works and SPF is in place (another trust setting, which says which tools may send for you), wait 2 days and add DMARC, the last one. I can walk you through it.
 >
 > Source: Google Workspace Help, "Set up DKIM", page updated 17 Dec 2026, read 23 Dec 2026. I have described the record to add, not Cloudflare's screens. If you get stuck inside Cloudflare, tell me and I'll look up their current steps.
 
 ### Why this was the right path
 
 - The clicks came from Google's page as it stood that day. The knowledge of where people go wrong came from the knowledge files. Each did the job it is good at.
-- One question was asked, and it was the one that changes the instructions.
+- One question was asked, and it was the one that changes the instructions. It was asked in plain words ("where do you manage your domain settings?"), not "where is your DNS?".
+- A technical how-to was still written simply: one line on what DKIM is, plain words for each technical name, and the exact text to paste in a copy box.
 - Her profile shaped the answer: twice, not six times.
 - The source and the date are in the answer, so she can judge how fresh it is.
 - The answer says where the search stopped.
@@ -350,7 +375,7 @@ A user whose mailboxes came from a reseller. The reseller usually sets DKIM up, 
 ### What the profile says
 
 - **Business:** Marco does bookkeeping for restaurants.
-- **Setup:** bought a new sending domain last week at Namecheap. No mailboxes yet. His main business domain is separate and has his real email on it.
+- **Cold email (added earlier):** bought a new sending domain last week at Namecheap. No mailboxes yet. His main business domain is separate and has his real email on it.
 
 ### The thinking
 
@@ -372,12 +397,12 @@ A user whose mailboxes came from a reseller. The reseller usually sets DKIM up, 
 >
 > **What I'll do**
 > 1. Open Google Admin and copy the verification code Google gives you.
-> 2. Open Namecheap, go to the DNS settings for your new domain, and add one TXT record with that code.
+> 2. Open Namecheap, go to the settings for your new domain, and add one line of text with that code. This is how Google checks the domain is yours.
 > 3. Go back to Google and press verify.
 >
 > **What I won't do**
 > - Type any password or code. If a sign-in screen appears, I'll stop and you sign in.
-> - Change or delete any record that is already there. I only add one.
+> - Change or delete any setting that is already there. I only add one line.
 > - Buy or upgrade anything.
 >
 > One check first: this is the new sending domain with no email on it yet, right? Not your main business domain?
@@ -403,14 +428,14 @@ A user whose mailboxes came from a reseller. The reseller usually sets DKIM up, 
 
 The message at that stop:
 
-> The domain is verified. Google is now offering to switch on Gmail for it, which adds email records to the domain. You'll need that before the mailboxes can receive replies, and it is safe on a domain with no email. But it wasn't in our plan, so I've stopped. Do you want me to carry on, or leave it here?
+> The domain is verified. Google is now offering to switch on Gmail for it, which adds a few settings that tell the internet to deliver this domain's email to Google. You'll need that before the mailboxes can receive replies, and it is safe on a domain with no email. But it wasn't in our plan, so I've stopped. Do you want me to carry on, or leave it here?
 
 ### The report that was sent at the end
 
 > **Done. Your new domain is verified in Google Workspace.**
 >
 > **What I changed**
-> - Namecheap DNS: added 1 TXT record (Google's verification code). Nothing else was edited or removed.
+> - Namecheap domain settings: added 1 line with Google's code (a TXT record). Nothing else was edited or removed.
 >
 > **What I checked**
 > - Google Admin now shows the domain as verified.
@@ -419,7 +444,7 @@ The message at that stop:
 > - Nothing right now.
 >
 > **Next step**
-> Switch on Gmail for this domain, then create your mailboxes. After that come SPF and DKIM. I can carry on with the same rules: I add, you sign in, and I ask before anything that wasn't agreed.
+> Switch on Gmail for this domain, then create your mailboxes. After that come SPF and DKIM, two settings that prove your emails really come from you, so they land in the inbox. I can carry on with the same rules: I add, you sign in, and I ask before anything that wasn't agreed.
 
 ### Why this was the right path
 
@@ -455,7 +480,7 @@ The message at that stop:
 ### What the profile says
 
 - **Business:** Lena is a leadership coach.
-- **LinkedIn:** one account, 6 years old, about 2,300 connections, free plan. She sends invites by hand. No tool.
+- **LinkedIn (added earlier):** one account, 6 years old, about 2,300 connections, free plan. She sends invites by hand. No tool.
 
 ### The thinking
 
@@ -477,7 +502,7 @@ The message at that stop:
 > - Nobody outside LinkedIn knows when the week resets. Some say Monday, some say a rolling 7 days. So spread your invites evenly and don't try to use up the week.
 > - For you, sending by hand on working days, 100 a week is about 20 a day.
 >
-> One more thing: LinkedIn says restrictions come when many invites are ignored or left pending. So who you invite matters more than the exact count. Want me to show you how to check your pending invites?
+> One more thing: LinkedIn says limits kick in when many invites are ignored or never accepted. So who you invite matters more than the exact count. Want me to show you how to check the invites you've sent that nobody has accepted yet?
 
 ### Why this was the right path
 
@@ -508,10 +533,10 @@ The topic is the same. The first move is different.
 
 | Type | First move | Ask the user? | Where the facts come from | The answer ends with |
 |---|---|---|---|---|
-| **ASK** | List what it depends on. Check the profile | Yes, only for what is missing. Up to 4 questions | Their facts, plus the method and maths in the knowledge files | The assumption named, and one next step |
-| **DIAGNOSE** | Lay out where it can break. Check from the bottom up | Yes, for the facts that locate the break | Their numbers, checked against the knowledge files | What to do today, what to leave alone, and when to check again |
+| **ASK** | List what it depends on. Check the profile | Yes, only for what is missing and would change the answer. At most 3, one thing each | Their facts, plus the method and maths in the knowledge files | The assumption named, and one next step |
+| **DIAGNOSE** | Lay out where it can break. Check from the bottom up | Yes, at most 3, only about the break. Checks they can run count for more than questions | Their numbers, checked against the knowledge files | What to do today, what to leave alone, and when to check again |
 | **SEARCH** | Split what stays the same from what changes. Search the official source | Only the one thing that picks the right instructions | Today's official page, plus the knowledge files for where people get stuck | The source and the date |
 | **DO** | Agree what "done" means. Check what can be controlled | Yes, for a clear yes to the plan | Current official steps, looked up first | What changed, what was checked, what is left |
 | **EXPLAIN** | Answer | No | The knowledge files, with whose fact it is | One offered next step |
 
-In all five: use the profile, say what was assumed, and never give an answer that would read the same for every business.
+In all five: use the profile, never ask what is already known, never give options to pick from, say what was assumed, and never give an answer that would read the same for every business.

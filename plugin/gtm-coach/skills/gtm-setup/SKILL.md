@@ -6,89 +6,102 @@ description: >
   setup", "set up my profile", "update my profile", "my business has
   changed", "change my offer", "change my target audience", or when an
   outbound question comes up and no saved profile (gtm-profile.md) can be
-  found. It interviews the user about their business, offer, audience,
-  goals, budget and current outreach, helps beginners work out their
-  market, and saves the result so later answers fit them.
+  found. It asks the user for three things, their business, their offer
+  and their target audience, through a website, a document or a few typed
+  lines. Claude works out the rest itself and saves a short profile so
+  later answers fit them.
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # GTM setup
 
 ## Why this exists
 
-Every answer this plugin gives depends on who is asking. This setup collects that once, so the user is not asked the same things in every conversation, and so the advice fits their business from the first question.
+Every answer this plugin gives depends on who is asking. The setup learns three things once: **the business, the offer and the target audience.** Claude works out everything else from what the user gives.
 
-Many users are beginners. Some will not know their market or have a clear offer yet. That is expected. The setup helps them work it out. It never sends them away to "go define your ICP".
+Keep it simple. The setup is one request from Claude, one reply from the user, and a saved profile. Anything else an answer needs (mailboxes, tools, budget, results) is asked later by the `gtm-advisor` skill, only when a question needs it.
 
-The result is one file, `gtm-profile.md`, saved in the user's working folder. The `gtm-advisor` skill reads it before answering.
+## How to talk during setup
 
-## Before starting
+- Speak to the user directly: "you", "your business", "your offer". Never "the business", "the sample business" or "this user".
+- Simple, everyday words. Short sentences. No jargon or short forms (ICP, TAM, GTM) in what the user reads, in the request or in the summary. Say "who you sell to", not "your ICP".
+- Do not interview. The setup asks for three things, once.
+- **No multiple choice.** No option lists, no ranges, no example answers, and no tool that shows clickable choices.
+- Never ask for passwords, API keys, 2FA codes or card details.
 
-1. **Look for an existing profile.** Check the working folder for `gtm-profile.md`.
-   - Found: show a short summary, ask what has changed, and update only those parts. Do not run the whole interview again.
-   - Not found: start fresh.
-2. **Tell the user what is about to happen**, in three or four lines: it takes about 10 minutes, it is asked once and saved, "not sure" is a fine answer to anything, and they can skip any part.
-3. **Offer a shortcut.** If they have a website, an offer document or a pitch deck, offer to read it first and fill in what it shows. Ask before opening a website. Then confirm what was found, and ask only about the gaps. Confirming is faster for the user than answering from scratch.
+## Step 1: Look for an existing profile
 
-## How to run the interview
+Check the working folder for `gtm-profile.md`.
 
-Treat it as a conversation, not a form.
+- **Found:** show a 3-line summary and ask what has changed. Update only that.
+- **Not found:** go to step 2.
 
-- Ask **one round at a time**, with up to 4 short questions in a round. Wait for the answers before the next round.
-- Use plain words. "How many people could buy from you?" and not "What's your TAM?"
-- Offer ranges when a number is hard to know: "under 2,000, between 2,000 and 50,000, or more?"
-- Accept "not sure" every time. Record it as not known and move on, or help them estimate it if it matters a lot (market size does).
-- Skip rounds that do not apply. Someone who has never sent an email has no results to report.
-- Do not give advice in the middle of the interview. Note the issue and come back to it at the end. The one exception is the market round: if they do not know who to target, work on that now, because the rest depends on it.
-- If a question tool with clickable options is available, use it for questions that have clear choices. Otherwise ask in chat.
+## Step 2: Ask for the three things
 
-Never ask for passwords, API keys, 2FA codes or card details. The profile does not need them.
+Send one short message. Say it is a one-time setup, then ask for:
 
-## The rounds
+1. **Your business:** what you do.
+2. **Your offer:** what you sell and what the customer gets.
+3. **Your target audience:** who you sell to.
 
-Read `references/profile-template.md` for the exact fields. In short:
+Say they can give it any way they like:
 
-| Round | What to find out | Why it matters later |
-|---|---|---|
-| **1. Business** | What they sell, to whom, the price, what a customer is worth over time, country, team size | Decides whether outbound can pay back at all |
-| **2. Offer** | The main offer in one line, the result it gives and how fast, proof (results, case studies), any guarantee | Weak offers and missing proof change almost every answer |
-| **3. Audience** | Industry, job titles, company size, location, and roughly how many such people exist | Market size drives volume, tools and how careful to be |
-| **4. Goal and limits** | Calls or customers wanted per month, how many they can handle, who answers replies, monthly budget, hours per week | Stops plans that are too big to run or too costly |
-| **5. Channels and setup** | Which channels they use or plan (cold email, LinkedIn, both, none yet). For each one, what exists today | Avoids advice that ignores what they already have |
-| **6. Results so far** | Only if they have sent anything: volumes, replies, positive replies, bounces, calls booked, any warnings or restrictions | The user's own numbers beat every rule of thumb |
+- **a website link** (easiest),
+- **a document** (an offer doc, pitch deck, sales page or notes: attach it, paste it or give its file path),
+- **or a few lines typed straight in.**
 
-For round 5, go only as deep as the channels they named:
+That is the only question in the setup. Do not add more.
 
-- **Cold email:** domains and their age, number of mailboxes, mailbox provider, where DNS is managed, sending tool, emails per day, lead source.
-- **LinkedIn:** how many real people can send from their own profile and whether each has agreed, each account's age and number of connections, the plan (free, Premium, Sales Navigator), by hand or with a tool, which tool.
-- **Other tools:** CRM, lead database, calendar link.
+## Step 3: Read it and work out the rest
 
-Do not give the LinkedIn automation risk talk during setup. Record "Automation risk heard" as "no". The advisor skill covers it, once, when it becomes relevant.
+Read what they gave.
 
-## When the user does not know their market
+- **Website:** read the home page, then up to 4 more pages that show the offer: services or product, pricing, case studies or customers, about. If the site cannot be opened here, say so in one line and ask them to paste the text or type a few lines instead.
+- **Document or text:** read all of it.
 
-This is the beginner path. Read `references/finding-your-market.md` and work through it with them, one question at a time. The goal is 2 or 3 groups worth testing, with a rough size for each. It is not a perfect answer. Record the result in the profile and mark it as a first guess to test.
+Then work out the profile yourself. Do not ask follow-up questions.
 
-If they have no clear offer either, work out a first version of the offer before the market, using the same file.
+| Work out | How |
+|---|---|
+| What you sell, and who buys it | What they said, or the home page and product pages |
+| The offer, and the result it promises | Headline, sales page, pricing page |
+| Price | Pricing page, if shown. If not shown, leave it out |
+| Proof | Case studies, numbers, testimonials, logos, if shown |
+| Where you sell | Contact page, currency, language, case study locations |
+| Who to target | Their own words if they gave them. Otherwise your read from the customers, case studies and offer: industry, rough company size, location |
+| Who to contact | The buyer's likely job title, from the offer and the customers |
 
-## Save the profile
+Be specific. "B2B SaaS companies with 20 to 200 staff in the US, contact the Head of Sales" is useful. "Businesses that need growth" is not.
 
-1. Fill in `references/profile-template.md` with what was learned. Keep the user's own words where they are clear.
-2. For each fact, keep it honest about where it came from. Use the template's three marks: stated by the user, estimated together, or not known. An estimate that looks like a fact will mislead later answers.
-3. Put today's date at the top, and on any measured results.
+**When the material is thin** (one line, or no clear buyer), still make your best guess from what they sell, and mark it as your estimate. Do not ask questions to fill the gaps. A missing price or proof is fine. If a later question needs it, the advisor asks then.
+
+## Step 4: Save the profile
+
+1. Use the format in `references/profile-template.md`. Fill in only its core part: Business, Offer, Audience, and Notes if needed. Leave out any line you have nothing for.
+2. Mark where each fact came from, using the template's marks. Your own read goes in as `(estimate)`. An estimate that looks like a fact will mislead later answers.
+3. Put today's date at the top.
 4. Save it as `gtm-profile.md` in the working folder.
-5. If files cannot be saved in this session, give the finished profile in one block and ask the user to keep it and paste it at the start of later conversations. Say plainly that it could not be saved.
+5. If files cannot be saved in this session, give the profile in one block. Ask them to keep it and paste it at the start of later conversations. Say plainly that it could not be saved.
 
-## Finish
+## Step 5: Show it and finish
 
-1. Show a summary of about 8 to 12 lines. Not the whole file.
-2. Say where it was saved, and that they can change it any time by saying "update my profile".
-3. Name the one or two things that would be most useful to work on first, based on what came up. For example: no proof for the offer, a market too small for volume sending, nobody available to answer replies. Offer to start on one. Do not start unasked.
+Show what you saved in 5 to 8 short lines, speaking to them: "You sell ...", "Your buyers are ...". Point out which lines are your own estimate.
+
+Then, in one or two lines: it is saved, they can correct anything by just telling you, and they can now ask any question about cold email or LinkedIn outreach.
+
+Do not wait for approval before saving. Do not give advice or a to-do list unless they ask. If they correct something, update the file.
+
+## If they later want help choosing who to target
+
+If the user says they don't know who to sell to, or asks for help choosing a market, use `references/finding-your-market.md`. Never run it as part of the setup itself.
 
 ## Never do this
 
-- Never make the user finish the setup before answering a simple question. If they ask something in the middle, answer it and come back.
-- Never fill a gap with a guess and save it as a fact.
-- Never record that the user accepted a risk they have not been told about.
+- Never ask more than the one setup request.
+- Never use multiple choice, option lists, ranges or clickable question tools.
+- Never ask about anything the user already gave.
+- Never ask about tools, domains, mailboxes, LinkedIn accounts, budget, goals, team or results during setup.
+- Never make the user finish the setup before answering a question. If they ask something in the middle, answer it and come back.
+- Never save a guess as a fact.
 - Never put secrets in the profile.

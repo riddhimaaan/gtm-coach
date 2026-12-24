@@ -25,7 +25,7 @@ Then say "set me up".
 
 ## What it does
 
-- **Learns your business once.** A short setup asks about your business, offer, audience, goals, budget and current outreach, and saves it. If you don't know your market yet, it helps you work it out.
+- **Learns your business once.** Give it your website, a document or a few lines of text. Claude works out what you sell, your offer and who to target, and saves it. Anything else, like your mailboxes or tools, it asks about only when a question needs it.
 - **Answers by working out what the answer depends on.** Ask "how many mailboxes do I need?" and Claude checks what it knows about you, asks only for what is missing, and shows its maths.
 - **Finds what is broken before suggesting a fix.** "No replies" could be five different problems. Claude finds which one.
 - **Looks up what changes.** For prices, limits and click-by-click steps, Claude searches the official source and tells you the date.
@@ -47,7 +47,7 @@ Not included yet: offer crafting in depth, creative outbound, and LinkedIn targe
 
 ## How to use it
 
-1. **Run the setup.** Say "set me up" or "start the GTM setup". It takes about 10 minutes.
+1. **Run the setup.** Say "set me up". Claude asks for three things: your business, your offer and your target audience. Give it your website, a document, or a few lines typed in. Claude works out the rest and saves it. No other questions.
 2. **Ask your question.** For example:
    - "How many mailboxes and domains should I buy?"
    - "I've sent 2,000 emails and got no replies. What's wrong?"

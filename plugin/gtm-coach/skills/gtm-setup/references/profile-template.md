@@ -1,91 +1,88 @@
 # Profile template
 
-Save the finished profile as `gtm-profile.md` in the user's working folder.
+Save the profile as `gtm-profile.md` in the user's working folder.
 
-Rules for filling it in:
+The profile has two parts:
 
-- Keep it short. One line per field where possible.
-- Mark where each fact came from:
-  - no mark = the user stated it
-  - `(estimate)` = worked out together, or a rough guess
+- **Core:** Business, Offer and Audience. Filled in at setup.
+- **Added later:** sections that are added only when a question brings up a lasting fact, such as how many mailboxes the user has. Setup never asks for these.
+
+## Rules
+
+- **Write to the user.** Use "You sell", "Your buyers". Never "they" or "the business". The user may open this file.
+- **Only write what you know.** If a fact is not known, leave the line out. Do not write "not asked". Write "not known" only when the user was asked and said they don't know, because that stops the same question being asked again.
+- **Keep it short.** One line per fact. The core part is about 10 to 15 lines.
+- **Mark where each fact came from**, at the end of the line:
+  - no mark = the user said it
+  - `(website)` or `(document)` = read in what they gave
+  - `(estimate)` = your own read, or a rough guess worked out together
   - `not known` = asked, and the user did not know
-  - `not asked` = this part did not apply or was skipped
-- Put a date on measured results. Results get old quickly.
-- Leave out sections for channels the user does not use. Keep the heading with "not used".
-- No passwords, keys, codes or card details. Ever.
+- **Date things that change.** Put the date at the top, and on every result or number from an added-later section.
+- **No secrets.** No passwords, keys, codes or card details, ever.
 
 ---
 
+## Core: filled in at setup
+
 ```markdown
-# GTM profile
+# Your GTM profile
 
 Last updated: <date>
-Set up by: <first name or business name>
 
 ## Business
-- What they sell:
-- Who buys it:
+- You sell:
+- Your buyers:
 - Price:
-- What one customer is worth over time:
-- Country and main market:
-- Team (who does sales, who answers replies):
+- Where you sell:
 
 ## Offer
-- Main offer in one line:
-- Result it gives, and how fast:
-- Proof (results, case studies, numbers):
-- Guarantee or risk reducer:
-- Known weak spots:
+- Your offer in one line:
+- The result you promise, and how fast:
+- Your proof:
 
 ## Audience
-- Industry or type of company:
-- Job titles:
-- Company size:
-- Location:
-- Rough number of people who could buy:
-- What makes someone need this now:
-- How sure they are about this audience: (proven with customers / first guess to test)
-- Other groups worth testing:
+- Who to target: industry, company size, location
+- Who to contact: job titles
+- How sure this is: (proven with customers / first guess to test)
 
-## Goal and limits
-- Calls or customers wanted per month:
-- Calls they can handle per week:
-- Monthly budget for outreach:
-- Hours per week they can give it:
-- Who answers replies, and how fast:
+## Notes
+- Anything else you said that will matter later
+```
 
-## Cold email
-- Status: (not started / setting up / sending)
-- Sending domains, and when each was bought:
-- Mailboxes (how many, which provider):
+Leave out any line you have nothing for. Leave out Notes if it is empty.
+
+---
+
+## Added later: only when a question needs it
+
+Add one of these sections only when the user shares a lasting fact that fits it. Add only the lines you have. Never ask questions just to fill a section.
+
+```markdown
+## Cold email (as of <date>)
+- Domains, and when each was bought:
+- Mailboxes: how many, which provider
 - Where DNS is managed:
 - Sending tool:
-- Warm-up: (on since <date> / off)
+- Warm-up: on since <date> / off
 - Emails per day:
 - Lead source:
 
-## LinkedIn
-- Status: (not used / by hand / assisted / automated)
-- Senders (real people sending from their own profile, and whether each agreed):
-- Each account: age, connections, plan, country they log in from:
-- Tool:
-- Daily and weekly invite settings:
-- Automation risk heard: no
-- How much the profile matters to them:
+## LinkedIn (as of <date>)
+- Who sends: real people sending from their own profile, and whether each agreed
+- Each account: age, connections, plan
+- By hand or with a tool, and which tool:
+- Invite settings per day and week:
+- Automation risk explained: yes, on <date>
 - Past warnings or restrictions:
 
-## Other tools
-- CRM:
-- Lead database:
-- Calendar link:
+## Goal and limits
+- Calls or customers wanted per month:
+- Monthly budget for outreach:
+- Who answers replies:
 
-## Results so far
-(Each line with the date and the number of emails or invites it covers.)
-- Cold email: sent / replies / positive replies / bounce rate / calls booked:
-- Emails per booked call:
-- LinkedIn: invites sent / acceptance rate / pending invites / replies / meetings:
-
-## Notes
-- Things to work on first:
-- Anything else the user said that will matter later:
+## Results (each line dated, with how many emails or invites it covers)
+- Cold email: sent / replies / positive replies / bounces / calls booked
+- LinkedIn: invites sent / accepted / replies / meetings
 ```
+
+The line "Automation risk explained" goes in only after the LinkedIn rules and risk have been explained to the user. If it is missing, they have not been told yet.
